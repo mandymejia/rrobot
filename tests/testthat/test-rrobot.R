@@ -8,13 +8,6 @@ test_that("emprule_rob flags correct outliers", {
   expect_false(any(result[1:6]))
 })
 
-test_that("univOut records the call", {
-  result <- rrobot:::univOut(matrix(rnorm(20), ncol = 1), method = "robZ")
-
-  expect_true(is.call(result$call))
-  expect_identical(result$call$method, "robZ")
-})
-
 test_that("SHASH transforms round trip", {
   x <- rnorm(50)
   z <- normal_to_SHASH(x, mu = 1, sigma = 2, nu = 0.2, tau = 1.1)

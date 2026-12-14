@@ -3,23 +3,12 @@
 export(SHASH_out)
 export(SHASH_to_normal)
 export(normal_to_SHASH)
-importFrom(MASS,
-  ginv,
-  mvrnorm
-)
 importFrom(gamlss,
   coefAll,
   gamlssML
 )
-importFrom(imputeTS,na_interpolation)
 importFrom(isotree,isolation.forest)
-importFrom(robustbase,lmrob)
 importFrom(stats,
-  coef,
   median,
-  predict,
-  rnorm,
-  var,
-  vcov
+  predict
 )
-importFrom(tibble,as_tibble)
